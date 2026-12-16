@@ -24,7 +24,7 @@ on:
 
 jobs:
   check-ios:
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     env:
       IOS_SIMULATOR_NAME: 200OK-CI-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
